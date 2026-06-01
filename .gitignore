@@ -1,0 +1,10 @@
+# Packet Tracer generated/autosave files
+*.tmp
+*.bak
+*.autosave
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
